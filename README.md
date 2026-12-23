@@ -257,6 +257,7 @@ The Compose service runs read-only, with all capabilities dropped and `no-new-pr
 | `REQUEST_MARKER_PREFIX` | `cert-requests` | Policy path checked for authorization |
 | `ACME_SERVER` | `letsencrypt` | acme.sh server name or directory URL |
 | `ACME_EMAIL` | | ACME account email |
+| `ACME_KEY_LENGTH` | `ec-384` | Certificate private-key size passed to acme.sh |
 | `ACME_DNS_PROVIDER` | `dns_cf` | acme.sh DNS hook. Its credentials are read from `secret/certproxy/dns` and passed as env vars, so any acme.sh provider works. |
 | `ACME_HOOKS_DIR` | | Optional directory of extra `dns_*.sh` hook scripts |
 | `TLS_MODE` | `files` | `self` (with `PUBLIC_HOSTNAME`), `files` (`TLS_CERT_FILE`, `TLS_KEY_FILE`) or `none` |

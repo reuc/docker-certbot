@@ -185,7 +185,7 @@ pub mod tests {
             acme_server: "letsencrypt_test".into(),
             acme_email: None,
             acme_dns_provider: "dns_cf".into(),
-            acme_key_length: "ec-256".into(),
+            acme_key_length: "ec-384".into(),
             acme_dns_sleep: None,
             acme_ca_bundle: None,
             acme_hooks_dir: None,
