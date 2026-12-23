@@ -420,7 +420,7 @@ mod tests {
             server: "letsencrypt".into(),
             email: Some("ops@example.com".into()),
             dns_provider: "dns_cf".into(),
-            key_length: "ec-256".into(),
+            key_length: "ec-384".into(),
             dns_sleep: Some(1),
             ca_bundle: None,
             hooks_dir: None,

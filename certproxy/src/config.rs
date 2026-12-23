@@ -171,7 +171,7 @@ impl Config {
             acme_server: var_or("ACME_SERVER", "letsencrypt"),
             acme_email: var("ACME_EMAIL"),
             acme_dns_provider: var_or("ACME_DNS_PROVIDER", "dns_cf"),
-            acme_key_length: var_or("ACME_KEY_LENGTH", "ec-256"),
+            acme_key_length: var_or("ACME_KEY_LENGTH", "ec-384"),
             acme_dns_sleep: var("ACME_DNS_SLEEP")
                 .map(|v| v.parse())
                 .transpose()
