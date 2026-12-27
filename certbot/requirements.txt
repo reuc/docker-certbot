@@ -1,6 +1,6 @@
-acme==5.10.0 \
-    --hash=sha256:12f7de98431d39028e02daafe512a82a1496964cbebcfe6d9a115147c9ad1861 \
-    --hash=sha256:406c2ee832ad7903cba9d300fb53c5f2a66b4fe0793ee0eb8b1a19760db3f71a
+acme==5.12.1 \
+    --hash=sha256:d237d423c546f3de27c39e6d7aa941fd26c3ad58f5cd4d93c03c0d9bff05a924 \
+    --hash=sha256:e1076bda0abdc25631d900306f72f128bd020875b90b2e9b8cacabc0d149e1f0
     # via
     #   certbot
     #   certbot-dns-cloudflare
@@ -40,9 +40,9 @@ botocore==1.43.115 \
     # via
     #   boto3
     #   s3transfer
-certbot==5.10.0 \
-    --hash=sha256:522517720f39b5ddb5a2841bda87f27693a1f58e9fa90d6823c288822cc9a204 \
-    --hash=sha256:a49bb7773b343e32871964983adb95140b1ef771566c5f090f4b7e3f45900f65
+certbot==5.12.1 \
+    --hash=sha256:d67de28e1016ccdcd050d5fda8e95718d5692db6171509936dcd01e10ee83693 \
+    --hash=sha256:fd59281ee2999af03218abf53cc7118edc42978d341fd81977568bda0e5d0b39
     # via
     #   -r requirements.in
     #   certbot-dns-cloudflare
@@ -58,57 +58,57 @@ certbot==5.10.0 \
     #   certbot-dns-rfc2136
     #   certbot-dns-route53
     #   certbot-dns-sakuracloud
-certbot-dns-cloudflare==5.10.0 \
-    --hash=sha256:517e24e413687cacbd9147e2d8c2a586f8742e1dbaea23851bdbb25d26849533 \
-    --hash=sha256:b6ecf056570d0d7b1a9fe85d01eae9f07060f76eca6b7f7c939ede5f58c49dee
+certbot-dns-cloudflare==5.12.1 \
+    --hash=sha256:1e4a68b8caff8a70d977c7f343eaa9a7abf28e8c2a7dfd1a67902e67b22073e6 \
+    --hash=sha256:e1469d695cf64b4a4346b0ebbd361449971ec9d7a0cae49898204421f42cbc2e
     # via -r requirements.in
-certbot-dns-digitalocean==5.10.0 \
-    --hash=sha256:c277fbbcfdd59595e59e8395ca91b86bc04d79084466185251c9b657aaa2aaf9 \
-    --hash=sha256:cf2b65632c9f9da15dc21f0302cfdad994c0d3a70fdc97192d0467b7046d91f6
+certbot-dns-digitalocean==5.12.1 \
+    --hash=sha256:7f0073c93fc3251db0485b47ae9f5384c70b7cb049f8486ed389fb2f704b859b \
+    --hash=sha256:ae0b389417e169aebb28ddc9daac5339dfa440be5daa4abc467a955d680fa41a
     # via -r requirements.in
-certbot-dns-dnsimple==5.10.0 \
-    --hash=sha256:0fc27054f8d9bfb1c208cfaf757f3cd1f45eac0e52d2e10fbb209753d2cd72c7 \
-    --hash=sha256:85191c8397f1770de934f08ab8e0e0f055d08b538675631ea263decc0ff4ab7a
+certbot-dns-dnsimple==5.12.1 \
+    --hash=sha256:bccfa31cf3f564b4b1ed945cabc318c8bd36bb6375565001c983066bd5a6a4ab \
+    --hash=sha256:e0b42c9d15520aa623bc923296a08d935f2f0ced95f92846f8343a230bd4b366
     # via -r requirements.in
-certbot-dns-dnsmadeeasy==5.10.0 \
-    --hash=sha256:b1b6a05267efc89c6a53da919670bb1ecc573526bc36204eebe8e1bff4b89dd3 \
-    --hash=sha256:d196808f56cb192c6a6214a95ec60cf3e564deb43bd6301ea1545f34b47f91de
+certbot-dns-dnsmadeeasy==5.12.1 \
+    --hash=sha256:477e923a42e71d0fddd6fccadad853e6b1e565f139bf20638538cf07f1ce9513 \
+    --hash=sha256:79fb3c5c831c44682d5f2ab87ab5610212c97a642616bf0cc427a84577ef2ac6
     # via -r requirements.in
-certbot-dns-gehirn==5.10.0 \
-    --hash=sha256:2ad1e71c37880d0b1b5bcabf246273913630f44bd5a4dbffea09cce4b069e958 \
-    --hash=sha256:c9cb3e0153e1e0eff08f570486dc6c69dd94c9d13126095acb9b1f258530d5df
+certbot-dns-gehirn==5.12.1 \
+    --hash=sha256:7b7c41e30c283ca779bec9269214be2cb4b11e91d7d073edeca9183fa5b2cdff \
+    --hash=sha256:a38874431890e22cae9ee9f289501887d0ce6787b7a1cd201186008405a0a968
     # via -r requirements.in
-certbot-dns-google==5.10.0 \
-    --hash=sha256:39482de62350337e197a0a422d5ec31548e04c24315715f34a05a3aea76044a3 \
-    --hash=sha256:cbec293617437ec18bd4b53b9fd70671a05b5e75fb11240cd652bd0cdfd2fbaa
+certbot-dns-google==5.12.1 \
+    --hash=sha256:5f8d2384be1a2dbbd70e865c1f27ac9f3cad045b170c9588a37468fa65ceb9f2 \
+    --hash=sha256:e7225e945cde957ee7789c374d396e322a00d3bcb6d906d07ca0fd5e024b4027
     # via -r requirements.in
-certbot-dns-linode==5.10.0 \
-    --hash=sha256:61319aa9e26d2d51dee6b63b56c59308cac0221e7b9719ae1b5bcf0b3efd81b9 \
-    --hash=sha256:790f999b3a7743f2bb27301909ecb9435750ae2e82147945a9f177392d11ed92
+certbot-dns-linode==5.12.1 \
+    --hash=sha256:5cffa9ba63a4f8933980463ffefa40d37b2babb031c4c449449541849723feab \
+    --hash=sha256:b70f3f9f90929ed8427e2e2a46836ad91e833faef6e6237d0e25ccaba7c34c30
     # via -r requirements.in
-certbot-dns-luadns==5.10.0 \
-    --hash=sha256:df6484c942c6a0d1eed3790c87f3f6a9d5c4b0c2db6deb3eeb65b8ad2b05c9d1 \
-    --hash=sha256:f0ed94abe9aaae3e5e8df705b1090a5b8c239ab2d7336e45623044a520c9b0f8
+certbot-dns-luadns==5.12.1 \
+    --hash=sha256:5ae8e8614cadcf83c9ea90d10070a169cf7a83249dd78e2d0924a67f28a150b6 \
+    --hash=sha256:ab0fda0c872c06b3c72a1fb13ee540e58b910f03efac325c876c1d1466bcd1ff
     # via -r requirements.in
-certbot-dns-nsone==5.10.0 \
-    --hash=sha256:a36ee31bb0776cf279347ffed3ffe584072b590615e46aee7092db41af77e8ea \
-    --hash=sha256:ac18c0a175fc3e38725978105be7d1ee3ff9b5309ea10bf1fa479048f2c2aa9d
+certbot-dns-nsone==5.12.1 \
+    --hash=sha256:c6b5ed3639c0023a00eb800c147e45c1df481f1711e074b0534012c28a2b05de \
+    --hash=sha256:cf8feac688afb31d81c931533eaeca9c8b02954588bfa4458477c000a9fee14a
     # via -r requirements.in
-certbot-dns-ovh==5.10.0 \
-    --hash=sha256:b655018f80fc70ea86c20780bff1fafe193ac0ba6189e540a4eb932db73f2c60 \
-    --hash=sha256:ea307e142c0123aa831131ea7148a22c42972327e4ec650cca931e68fd77489a
+certbot-dns-ovh==5.12.1 \
+    --hash=sha256:1c94703632b7a59b31e5fae8e6379f4a6eae0bad99ab46d6e6ae346390c87c81 \
+    --hash=sha256:9e71da576792584ee450582694f6be25c8f42839e03245180760464958ee1806
     # via -r requirements.in
-certbot-dns-rfc2136==5.10.0 \
-    --hash=sha256:2087f15bac89b8fce2824b5d1a0058678c8d608eb7e096d7e4fef0b7da252b22 \
-    --hash=sha256:322abb98e8d7db668efad19e8e85377a372c4b7ac6a97cc7a357b599a18407d0
+certbot-dns-rfc2136==5.12.1 \
+    --hash=sha256:61f6ff4dbdc819a39e03e25a7aa2ca5761b93a50e26f78926e499051a5f0b47d \
+    --hash=sha256:a0c93c671b6ac932814f164304d521a7b0f17455f1d936c53d38364274192297
     # via -r requirements.in
-certbot-dns-route53==5.10.0 \
-    --hash=sha256:1c30ae56134673c62a7bd4d39516b35c20eee8bb4cfa1788393fc48fdca0b44e \
-    --hash=sha256:6562d2541fbfed109f805ddb6070c7bb08e155719d2fba242dfd22e661f442f1
+certbot-dns-route53==5.12.1 \
+    --hash=sha256:016b87347e325b1af703931608aad77700f0d030015e28f5ba3ec181108e06e4 \
+    --hash=sha256:8b4eff4ca608c16a919384f5b1d3948a6afe377a810aa9fa3c7170e06641459d
     # via -r requirements.in
-certbot-dns-sakuracloud==5.10.0 \
-    --hash=sha256:2059c883b302979c3817c7b1408d101489c27e2521b7fef3211f78c40d1f59fc \
-    --hash=sha256:762d34445f1aa2877b248e0f8f0bc4d1513e9c8a354299f4dfd786552e209fd3
+certbot-dns-sakuracloud==5.12.1 \
+    --hash=sha256:cdb4a5ca1f9e4bec5475e3e241eb9511566dd47fb81b0dec96b5b03288953639 \
+    --hash=sha256:f067183c972d9778f8abb7c93911070f5e31315dabde1b5dd48ad1d535817fee
     # via -r requirements.in
 certifi==2026.10.19 \
     --hash=sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae \
@@ -556,9 +556,9 @@ jmespath==1.1.0 \
     # via
     #   boto3
     #   botocore
-josepy==2.2.0 \
-    --hash=sha256:63e9dd116d4078778c25ca88f880cc5d95f1cab0099bebe3a34c2e299f65d10b \
-    --hash=sha256:74c033151337c854f83efe5305a291686cef723b4b970c43cfe7270cf4a677a9
+josepy==2.4.0 \
+    --hash=sha256:25cb886fbc441bee9c69fe24375ad08a7d078095c6268736d14e03062bf1e66c \
+    --hash=sha256:8fdd9b9303102adfdf08335f2ef0eab830de6adaa3a9a8ef2e06461bf56ae93b
     # via
     #   acme
     #   certbot
